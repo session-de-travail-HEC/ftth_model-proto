@@ -552,7 +552,7 @@ def executer_reconstruction_sans_telechargement(
                     FROM zapm_commune_weights
                     GROUP BY ref_pm
                 ),
-                zapm_ core_agg AS (
+                zapm_core_agg AS (
                     SELECT
                         ref_pm,
                         ARG_MAX(operateur_infra, nb_locaux) AS operateur_infra,
